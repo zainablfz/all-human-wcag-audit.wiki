@@ -4,12 +4,12 @@
 
 De website van AFC heeft een accessibility score van 82%. Ik vind dit een behoorlijke nette score, alleen zijn er een aantal aandachtspunten die verbeterd moeten worden zodat de website toegankelijker wordt voor iedereen.
 
-### Errors
+## Errors
 
 
 
 
-### Passed audits
+## Passed audits
 
 * ``[aria-*]`` attributes match their roles
 * ``[aria-hidden="true"]`` is not present on the document ``<body>``
