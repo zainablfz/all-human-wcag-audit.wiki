@@ -7,23 +7,32 @@ De website van AFC heeft een accessibility score van 82%. Ik vind dit een behoor
 ## Errors
 
 ### Names and labels
+
 <img width="600" alt="Scherm­afbeelding 2023-10-16 om 20 18 32" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/45486970-440e-404e-a1aa-d56fbbad9b31">
+
+De button bevat geen goede naam. Waardoor screen readers dit oplezen als 'button', wat niet praktisch is voor mensen die de screen readers gebruiken. Want hiermee wordt de functie van een button aangegeven. 
 
 <img width="600" alt="Scherm­afbeelding 2023-10-16 om 20 18 47" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/4e8b22c3-792c-4b0b-a62a-f5cade1214ed">
 
+Er zijn twee afbeeldingen die geen alt tekst bevatten. Als gevolg kan de afbeelding worden overgeslagen of wordt de volledige url voorgelezen.
+
 <img width="600" alt="Scherm­afbeelding 2023-10-16 om 20 19 03" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/b3f729cf-8a71-4cb8-a937-9203a2c350c5">
+
+Hier ontbreekt de titel in de iframe. Hierdoor wordt de content niet beschreven en is het onduidelijk waar het om gaat en kan er ook verwarring ontstaan. 
 
 <img width="600" alt="Scherm­afbeelding 2023-10-16 om 20 19 14" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/fc473ae2-8c94-46b9-90f4-8ba8a9d5e2b3">
 
-
-
-
+Hierbij gaat het om de links die geen duidelijke naam bevatten. Links zijn belangrijk in een website, als je wilt dat de gebruiker actie onderneemt op jouw website. Hierdoor moeten links een duidelijke naam hebben zodat de navigatie op de website eenvoudig is.  
 
 ### Contrast
+<img width="600" alt="Scherm­afbeelding 2023-10-16 om 21 39 14" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/8483ecff-ad72-49fe-8a31-59e20ec61268">
 
+Hierbij gaat het om dat de tekst lastig(er) te lezen is door de kleurcontrast. Het gaat voornamelijk om een witte tekst met daarbij een rode achtergrond. Dit is vervelend voor mensen die slechtziend zijn, maar ook die geen beperking hebben.
 
 ### Navigation
+<img width="600" alt="Scherm­afbeelding 2023-10-16 om 21 39 42" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/08d0aa9a-b065-43f0-8429-a83abdc8efbe">
 
+De headings zijn niet in de juiste structuur (semantisch). Hierdoor is het moeilijker navigeren door de website heen. 
 
 
 ## Passed audits
