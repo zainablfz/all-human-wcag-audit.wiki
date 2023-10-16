@@ -1,5 +1,5 @@
 
-> > <img width="500" alt="Scherm­afbeelding 2023-10-16 om 12 06 52" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/e13d961f-6b8c-4295-82ef-5660b5d9edcb">
+> > <img width="700" alt="Scherm­afbeelding 2023-10-16 om 12 06 52" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/e13d961f-6b8c-4295-82ef-5660b5d9edcb">
 
 
 De website van AFC heeft een accessibility score van 82%. Ik vind dit een behoorlijke nette score, alleen zijn er een aantal aandachtspunten die verbeterd moeten worden zodat de website toegankelijker wordt voor iedereen.
@@ -7,6 +7,15 @@ De website van AFC heeft een accessibility score van 82%. Ik vind dit een behoor
 ## Errors
 
 ### Names and labels
+<img width="600" alt="Scherm­afbeelding 2023-10-16 om 20 18 32" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/45486970-440e-404e-a1aa-d56fbbad9b31">
+
+<img width="600" alt="Scherm­afbeelding 2023-10-16 om 20 18 47" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/4e8b22c3-792c-4b0b-a62a-f5cade1214ed">
+
+<img width="600" alt="Scherm­afbeelding 2023-10-16 om 20 19 03" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/b3f729cf-8a71-4cb8-a937-9203a2c350c5">
+
+<img width="600" alt="Scherm­afbeelding 2023-10-16 om 20 19 14" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/fc473ae2-8c94-46b9-90f4-8ba8a9d5e2b3">
+
+
 
 
 
