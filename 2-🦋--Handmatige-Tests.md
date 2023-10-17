@@ -3,7 +3,13 @@
 
 
 ## Keyboard navigatie test
+Om te testen hoe toegankelijk de website is voor alleen een keyboard, heb ik de keyboard navigatie test gedaan. Dit heb ik gedaan om te tabben door de website.
+Dit is best goed te doen, de elementen krijgen een rode outline waardoor het goed te zien is waar je momenteel bent. 
+Alhoewel er bij dit gedeelte er geen rode outline komt en het dus onduidelijk is waar je bent.
+<img width="800" alt="Scherm­afbeelding 2023-10-17 om 13 43 52" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/b49aab65-8c9a-440a-99e3-402062c6e81e">
 
+Bovendien krijgen button een witte background met een rode outline, dit vind ik duidelijk om te zien waar ik ben. 
+<img width="300" alt="Scherm­afbeelding 2023-10-17 om 13 46 02" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/acb66fb5-e1e7-4ec0-89f1-20b75b359e48">
 
 
 ## Screenreader test
