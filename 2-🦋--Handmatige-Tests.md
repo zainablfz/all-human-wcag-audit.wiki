@@ -1,4 +1,4 @@
-# The A11Y Project Checklist
+## The A11Y Project Checklist
 
 
 
@@ -24,7 +24,7 @@ Bovendien krijgen button een witte background met een rode outline, dit vind ik 
 
 
 ## Interactive elements test
-De links op de website zijn aangeduid met wanneer er op gehoverd, er een lijn eronder of naast komt. Dit laat zien dat het een link is. De links in de navigatiebar doen dit niet. Verder worden de achtergrondkleur van de buttons wit (met een animatie) om te laten zien dat er op geklikt kan worden.
+De links op de website zijn aangeduid met wanneer er op gehoverd, er een lijn eronder of naast komt. Dit laat zien dat het een link is. De links in de navigatiebar doen dit niet. Verder worden de achtergrondkleur van de buttons wit (met een animatie) om te laten zien dat er op geklikt kan worden. In de footer wordt hier geen gebruik van gemaakt.
 
 Ik was benieuwd of dit ook werkte op mijn telefoon. Hieruit is gebleken dat tijdens het scrollen en je er overheen gaat deze lijn/achtergrondkleur wel wordt weergegeven. Alleen als je scrolt en er niet overheen gaat dit niet wordt weergegeven. 
 
