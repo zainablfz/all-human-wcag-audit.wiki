@@ -15,10 +15,17 @@ De button bevat geen goede naam. Waardoor screen readers dit oplezen als 'button
 <img width="600" alt="Scherm­afbeelding 2023-10-16 om 20 18 47" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/4e8b22c3-792c-4b0b-a62a-f5cade1214ed">
 
 Er zijn twee afbeeldingen die geen alt tekst bevatten. Als gevolg kan de afbeelding worden overgeslagen of wordt de volledige url voorgelezen.
+<img width="400" alt="Scherm­afbeelding 2023-10-17 om 15 23 05" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/171df840-f4d2-43b9-bfb7-91c978015fa7">
+
+
+***
 
 <img width="600" alt="Scherm­afbeelding 2023-10-16 om 20 19 03" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/b3f729cf-8a71-4cb8-a937-9203a2c350c5">
 
 Hier ontbreekt de titel in de iframe. Hierdoor wordt de content niet beschreven en is het onduidelijk waar het om gaat en kan er ook verwarring ontstaan. 
+<img width="400" alt="Scherm­afbeelding 2023-10-17 om 15 23 30" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/6daa4796-ad6b-4cf1-9997-3e8201437c81">
+
+***
 
 <img width="600" alt="Scherm­afbeelding 2023-10-16 om 20 19 14" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/fc473ae2-8c94-46b9-90f4-8ba8a9d5e2b3">
 
@@ -29,8 +36,17 @@ Hierbij gaat het om de links die geen duidelijke naam bevatten. Links zijn belan
 
 Hierbij gaat het om dat de tekst lastig(er) te lezen is door de kleurcontrast. Het gaat voornamelijk om een witte tekst met daarbij een rode achtergrond. Dit is vervelend voor mensen die slechtziend zijn, maar ook die geen beperking hebben.
 
+
+
+<img width="400" alt="Scherm­afbeelding 2023-10-17 om 15 24 15" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/f9d04d86-4a0c-4466-b1ae-2ae1d58b884f">
+<img width="400" alt="Scherm­afbeelding 2023-10-17 om 15 25 23" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/c8c949e8-a846-4680-bbdd-7b97dc03e5f1">
+
+***
+
+
 ### Navigation
 <img width="600" alt="Scherm­afbeelding 2023-10-16 om 21 39 42" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/08d0aa9a-b065-43f0-8429-a83abdc8efbe">
+
 
 De headings zijn niet in de juiste structuur (semantisch). Hierdoor is het moeilijker navigeren door de website heen. 
 
