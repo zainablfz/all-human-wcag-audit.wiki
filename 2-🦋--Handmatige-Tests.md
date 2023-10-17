@@ -1,4 +1,4 @@
-## The A11Y Project Checklist
+Hier heb ik 4 handmatige tests gedaan om te kijken of deze website toegankelijk is en 
 
 
 
