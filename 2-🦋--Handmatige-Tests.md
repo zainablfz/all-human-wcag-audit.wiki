@@ -20,6 +20,7 @@ Bovendien krijgen button een witte background met een rode outline, dit vind ik 
 
 
 ## Screenreader test
+Om de screenreader test te doen ben ik naar instellingen gegaan en de VoiceOver optie aangedaan. Hierna heb ik de hele website doorlopen en was dit best goed te doen. Alleen zoals in de Lighthouse test al beschreven was, sommige afbeeldingen hadden geen alt tekst waardoor dit of niet werd voorgelezen of er iets anders werd gezegd wat niet gerelateerd was aan de content van de afbeelding zelf. Zo mis je inhoud van de website. Ook is er een section met verjaardagen van de leden van de club. Op de website wordt er maar 4 dagen weergegeven, maar er staan wel nog van de vorige dagen van de dagen die nog volgen. Hierdoor werd dit stukje best langdradig om te luisteren en overbodig.
 
 
 
