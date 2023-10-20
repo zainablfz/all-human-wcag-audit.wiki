@@ -24,7 +24,7 @@ Om de screenreader test te doen ben ik naar instellingen gegaan en de VoiceOver 
 
 
 ## Interactive elements test
-De links op de website zijn aangeduid met wanneer er op gehoverd, er een lijn eronder of naast komt. Dit laat zien dat het een link is. De links in de navigatiebar doen dit niet. Verder worden de achtergrondkleur van de buttons wit (met een animatie) om te laten zien dat er op geklikt kan worden. In de footer wordt hier geen gebruik van gemaakt.
+De links op de website zijn aangeduid met wanneer er op gehoverd, er een lijn eronder of ernaast komt. Dit laat zien dat het een link is. De links in de navigatiebar doen dit niet. Verder worden de achtergrondkleur van de buttons wit (met een animatie) om te laten zien dat er op geklikt kan worden. In de footer wordt hier geen gebruik van gemaakt.
 
 Ik was benieuwd of dit ook werkte op mijn telefoon. Hieruit is gebleken dat tijdens het scrollen en je er overheen gaat deze lijn/achtergrondkleur wel wordt weergegeven. Alleen als je scrolt en er niet overheen gaat met je vinger dit niet wordt weergegeven. 
 
