@@ -31,7 +31,7 @@ Ik was benieuwd of dit ook werkte op mijn telefoon. Hieruit is gebleken dat tijd
 
 ## Headings and Landmark test
 
-De headings zijn best duidelijk aangegeven. Alleen is er verwarring bij mij ontstaan, want de cards bevatten h2 elementen en er een card tussen zat wat een h3 element heeft. Dus dit kan nog verbeterd worden voor de semantiek van de HTML.
+De headings zijn best duidelijk aangegeven. Alleen is er verwarring bij mij ontstaan bij een section, want de cards bevatten h2 elementen en er toch een card tussen zat wat een h3 element heeft. Dus dit kan nog verbeterd worden voor de semantiek van de HTML.
 
 
 
