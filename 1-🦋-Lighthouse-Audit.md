@@ -40,7 +40,7 @@ Hierbij gaat het om de links die geen duidelijke naam bevatten. Links zijn belan
 ### Contrast
 <img width="600" alt="Scherm­afbeelding 2023-10-16 om 21 39 14" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/8483ecff-ad72-49fe-8a31-59e20ec61268">
 
-Hierbij gaat het om dat de tekst lastig(er) te lezen is door de kleurcontrast. Het gaat voornamelijk om een witte tekst met daarbij een rode achtergrond. Dit is vervelend voor mensen die slechtziend zijn, maar ook die geen beperking hebben.
+Hierbij gaat het om dat de tekst lastig(er) te lezen is door de kleurcontrast. Het gaat voornamelijk om een witte tekst met daarbij een rode achtergrond. Dit is vervelend voor mensen die slechtziend zijn, maar ook die geen beperking hebben. Dit kan opgelost worden door een color contrast checker te gebruiken en dit aan te passen zodat dit wel voldoet aan de AA level
 
 
 
