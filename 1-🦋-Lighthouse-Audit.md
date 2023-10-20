@@ -10,7 +10,7 @@ De website van AFC heeft een accessibility score van 82%. Ik vind dit een behoor
 
 <img width="600" alt="Scherm­afbeelding 2023-10-16 om 20 18 32" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/45486970-440e-404e-a1aa-d56fbbad9b31">
 
-De button bevat geen goede naam. Waardoor screen readers dit oplezen als 'button', wat niet praktisch is voor mensen die de screen readers gebruiken. Want hiermee wordt de functie van een button aangegeven. 
+De button bevat geen goede naam. Waardoor screen readers dit oplezen als 'button', wat niet praktisch is voor mensen die de screen readers gebruiken. Want hiermee wordt de functie van een button aangegeven. Dit kan opgelost worden in de code door: ``<button aria-label=" "> … </button>``
 
 <img width="600" alt="Scherm­afbeelding 2023-10-16 om 20 18 47" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/4e8b22c3-792c-4b0b-a62a-f5cade1214ed">
 
