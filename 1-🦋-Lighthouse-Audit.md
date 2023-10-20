@@ -25,7 +25,7 @@ Als oplossing kan hier een alt attribuut aan toegevoegd worden zodat dit duideli
 
 <img width="600" alt="Scherm­afbeelding 2023-10-16 om 20 19 03" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/b3f729cf-8a71-4cb8-a937-9203a2c350c5">
 
-Hier ontbreekt de titel in de iframe. Hierdoor wordt de content niet beschreven en is het onduidelijk waar het om gaat en kan er ook verwarring ontstaan. 
+Hier ontbreekt de titel in de iframe. Hierdoor wordt de content niet beschreven en is het onduidelijk waar het om gaat en kan er ook verwarring ontstaan. Dit kan zo opgelost worden in code door: ''<iframe title="value">''
 
 <img width="400" alt="Scherm­afbeelding 2023-10-17 om 15 23 30" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/6daa4796-ad6b-4cf1-9997-3e8201437c81">
 
