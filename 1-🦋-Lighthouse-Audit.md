@@ -18,7 +18,7 @@ Er zijn twee afbeeldingen die geen alt tekst bevatten. Als gevolg kan de afbeeld
 
 <img width="400" alt="Scherm­afbeelding 2023-10-17 om 15 23 05" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/171df840-f4d2-43b9-bfb7-91c978015fa7">
 
-Als oplossing kan hier een alt attribuut aan toegevoegd worden zodat dit duidelijk is tijdens het gebruiken van de screenreader
+Als oplossing kan hier een alt attribuut aan toegevoegd worden zodat dit duidelijk is tijdens het gebruiken van de screenreader. ``<img src="" alt="" >``
 
 
 ***
