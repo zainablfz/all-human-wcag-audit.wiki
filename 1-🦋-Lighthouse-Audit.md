@@ -18,6 +18,8 @@ Er zijn twee afbeeldingen die geen alt tekst bevatten. Als gevolg kan de afbeeld
 
 <img width="400" alt="Scherm­afbeelding 2023-10-17 om 15 23 05" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/171df840-f4d2-43b9-bfb7-91c978015fa7">
 
+Als oplossing kan hier een alt attribuut aan toegevoegd worden zodat dit duidelijk is tijdens het gebruiken van de screenreader
+
 
 ***
 
@@ -27,11 +29,13 @@ Hier ontbreekt de titel in de iframe. Hierdoor wordt de content niet beschreven 
 
 <img width="400" alt="Scherm­afbeelding 2023-10-17 om 15 23 30" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/6daa4796-ad6b-4cf1-9997-3e8201437c81">
 
+Als oplossing kan hier een titel aan toegevoegd worden zodat de gebruiker weet wat deze iframe inhoudt
+
 ***
 
 <img width="600" alt="Scherm­afbeelding 2023-10-16 om 20 19 14" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/fc473ae2-8c94-46b9-90f4-8ba8a9d5e2b3">
 
-Hierbij gaat het om de links die geen duidelijke naam bevatten. Links zijn belangrijk in een website, als je wilt dat de gebruiker actie onderneemt op jouw website. Hierdoor moeten links een duidelijke naam hebben zodat de navigatie op de website eenvoudig is.  
+Hierbij gaat het om de links die geen duidelijke naam bevatten. Links zijn belangrijk in een website, als je wilt dat de gebruiker actie onderneemt op jouw website. Hierdoor moeten links een duidelijke naam hebben zodat de navigatie op de website eenvoudig is. Dit kan opgelost worden in code om de button een duidelijke naam te geven 
 
 ### Contrast
 <img width="600" alt="Scherm­afbeelding 2023-10-16 om 21 39 14" src="https://github.com/zainablfz/all-human-wcag-audit/assets/144009548/8483ecff-ad72-49fe-8a31-59e20ec61268">
